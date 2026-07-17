@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="MT.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="top1">
+        <h2 id="heading1"> Weather Dashboard</h2>
+        <button id="Btn1" class="themeBtn">🌙</button>
+        </div>
+
+        <!-- Theme Toggle -->
+
+        <!-- <div class="theme-toggle">
+
+            <button id="themeBtn">🌙 Dark</button>
+
+        </div> -->
+
+
+
+        <!-- Search Section -->
+
+        <!-- <div class="search-section">
+
+            <input type="text" id="cityInput" placeholder="Enter city name..." />
+
+            <button id="searchBtn">Search</button>
+
+        </div> -->
+
+    <div class="top2">
+    <input type="text" id="cityInput" placeholder="Enter city name...">
+    <button id="Btn2">Search</button>
+</div>
+     
+    <div id="loading" class="spinner">Loading...</div>
+
+        <!-- Weather Display -->
+
+        <div id="weatherCard" class="weather-card" style="display: none;">
+             
+            <img id="weatherIcon" alt="Weather Icon">
+            <h2 id="cityname"></h2>
+            <p id="temperature"></p>
+            <p id="feelslike"></p>
+            <p id="humidity"></p>
+            <p id="windspeed"></p>
+            <p id="description"></p>
+            <button id="Btn3">Add to Favourites</button>
+        </div>
+
+        
+
+        <!-- Error Message -->
+
+        <div id="errorMsg" class="error" style="display: none;"></div>
+
+
+
+        <!-- Favorites -->
+
+        <div id="favouritesection">
+            <div class="top3">
+            <h3 id="heading2">Favorites</h3>
+           
+            </div>
+            <div id="favouritesList"></div>
+
+        </div>
+
+    </div>
+
+
+
+    <script src="MT.js"></script>
+    </body>
+    </html>

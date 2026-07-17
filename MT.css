@@ -1,0 +1,162 @@
+  * {
+     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        /* padding: 0; */
+        font-family: Arial, sans-serif;
+       /* background: #f0f2f5;*/
+        background: url(light.jpg);
+        min-height: 100vh; 
+        /* width: 420px; */
+
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    .container {
+        max-width: 420px; 
+        /*min-height: 600px;*/
+        margin: 0 auto;
+        width: 100%;
+        padding: 30px;
+        background: rgba(255, 255, 255, 0.15);
+        /* backdrop-filter: blur(12px); */
+
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 20px;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        display: flex;
+        flex-direction: column; 
+        align-items: center;
+    }
+    .top1 {
+                       width: 100%;
+                       justify-content: space-between;
+                       margin-bottom: 10px;
+        display: flex;               
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    #heading1 {
+        font-size: 32px;
+        font-weight: bold;
+        color: black;
+    }
+
+    .top2 {
+                     margin-bottom: 10px;
+        display: flex;
+        /* flex-direction: row; */
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+        /* margin-top: 5px; */
+    }
+    #Btn1 {
+        padding: 10px 15px;
+        border-radius: 5px;
+        cursor: pointer;
+        border: none;
+        margin-bottom: 20px;
+    }
+    #cityInput {
+        /* width: 75%; */
+        flex: 1;
+        padding: 10px;
+        border-radius: 5px;
+        border: none;
+        outline: none;
+    }
+    #Btn2 {
+        padding: 10px 15px;
+        border-radius: 5px;
+        cursor: pointer;
+        border: none;
+    }
+    #favouritesection {
+        width: 100%;
+        /*margin-top: 300px;*/
+                       background: rgba(255,255,255,.08);
+                       border-radius: 12px;
+                       padding: 15px;
+                       margin-top: 10px;
+
+    }
+ 
+    .top3 {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        margin-bottom: 15px;
+
+    }
+    #Btn3 {
+        padding: 10px 15px;
+        border-radius: 5px;
+        border: none;
+        cursor: pointer;
+
+                      margin-top: 10px;
+                      width: 100%;
+    }
+    .spinner{
+
+    width:40px;
+    height:40px;
+    border:4px solid white;
+    border-top:4px solid blue;
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+    margin:20px auto;
+    display:none;
+
+}
+
+.weather-card {
+    
+    width:100%;
+    background:rgba(255,255,255,.08);
+    border-radius:18px;
+    padding:15px;
+    margin:10px 0;
+    text-align:center;
+    /* min-height: 220px; */
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    
+}
+.fav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px;
+    margin-top:10px;
+    border-radius:12px;
+    background:rgba(255,255,255,.05);
+}
+/* .fav span {
+    color: white;
+} */
+.fav button{
+    border:none;
+    background: none;
+    /* background:#dcd0d0; */
+    /* color:rgb(255, 255, 255); */
+    width:35px;
+    height:35px;
+    border-radius:8px;
+    cursor:pointer;
+}
